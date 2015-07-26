@@ -7,4 +7,3 @@ Links:
 - [Sourcecode repository](https://github.com/splewis/csgo-retakes)
 - [Downloads](https://github.com/splewis/csgo-retakes/releases)
 - [This wiki](https://github.com/splewis/csgo-retakes/wiki)
-- [Changelog](https://github.com/splewis/csgo-retakes/blob/master/CHANGELOG.md)
